@@ -51,6 +51,7 @@ To maximize qualified B2B pipeline for Cynbit Technologies, this 30-day pilot ca
   2. *"Automate Repetitive Operations in 30 Days with Cynbit"*
   3. *"Scalable AI & Custom Software — Book a Free Tech Audit"*
 * **CTA & Offer:** **Book a Free Tech Audit** paired with a 20-minute AI and architecture consultation offer.
+* **Live Ad Preview URL:** [Click Here to View Ad Creative 1](https://canva.link/v5yiyj428p13vop)
 
 ### 2.2 Ad Creative 2 — Meta Retargeting & LinkedIn Carousel Ad *(Product-Grade Authority Angle)*
 * **Format & Visual:** Square dark-grid banner (`1080×1080 px`) featuring three stacked feature panels with cyan/blue icons covering AI automation/agents, custom web/cloud software, and adaptive coding/AI workflows.
@@ -61,6 +62,7 @@ To maximize qualified B2B pipeline for Cynbit Technologies, this 30-day pilot ca
   2. *"From Idea to Production-Ready AI — Talk to Cynbit"*
   3. *"Upgrade Your Tech Stack with Custom AI Automation"*
 * **CTA:** **Talk to Our Engineers**
+* **Live Ad Preview URL:** [Click Here to View Ad Creative 2](https://canva.link/iyafa5bkjfbtvji)
 
 ---
 
